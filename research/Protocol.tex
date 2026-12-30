@@ -1,0 +1,25 @@
+\documentclass[10pt,twocolumn]{article}
+\usepackage[margin=0.8in]{geometry}
+\usepackage{hyperref}
+\title{DermaFungi AI: Explainable Image Classification for a Future Superficial Fungal Disease Study}
+\author{Author and affiliation to be completed}
+\date{}
+\begin{document}
+\maketitle
+\begin{abstract}
+We describe a reproducible image-classification laboratory and propose a patient-grouped study of tinea corporis versus selected mimics. The completed experiment uses handwritten digits to verify the workflow. Clinical data acquisition and evaluation remain pending.
+\end{abstract}
+\section{Background}
+Clinical morphology can overlap across tinea corporis and inflammatory mimics. SkinDisNet offers a candidate training taxonomy \cite{skindisnet}. Dataset shifts across skin tone and collection setting motivate auditing independent populations \cite{ddi}.
+\section{Proposed Methods}
+Compare a custom CNN and transfer learning with conventional baselines. Use documented patient or acquisition groups for independent partitions. Lock the external test cohort before fitting. Select models by validation macro F1 and assess calibration and abstention. Use Grad-CAM as an attribution method and review failures with clinicians.
+\section{Executed Experiment}
+The local CPU experiment trained on 1,198 digit images and selected a checkpoint on 300 validation images. The held-out digit partition contained 299 images. CNN accuracy was approximately 95\%. The accompanying JSON contains exact metrics, conventional baselines and software versions.
+\section{Ethics and Limitations}
+Check data rights, consent, authorizations, labels, and patient linkage before accessing medical images. No clinical performance or subgroup estimate was obtained in the teaching experiment. Clinical deployment would require independently reviewed evidence, secure handling and appropriate oversight.
+\section{Conclusion}
+The implementation establishes a reproducible software path for a subsequent clinical study.
+\bibliographystyle{plain}
+\bibliography{References}
+\end{document}
+

@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DermaFungi AI | Research learning lab</title>
+<link rel="stylesheet" href="/assets/style.css">
+<script type="module" src="/assets/app.js"></script>
+</head>
+<body>
+<header><div class="shell top"><a href="/" class="brand"><span>DF</span> DermaFungi AI</a><a class="docs" href="/docs">API documentation ↗</a></div></header>
+<main class="shell">
+<section class="intro"><p class="eyebrow">COMPUTER VISION RESEARCH LAB</p><h1>See how the model<br>makes a prediction.</h1><p>Run a trained classifier, compare its scores, and inspect the image regions that contributed to its answer.</p></section>
+<aside><strong>Learning mode</strong><p>This checkpoint classifies handwritten digits. Use digit images only. Never upload patient photographs.</p></aside>
+<div class="grid">
+<section class="panel"><h2>Choose an image</h2><p>Use a built-in sample or upload a grayscale digit on a dark background.</p>
+<div class="preview"><img id="preview" alt="Selected digit image" hidden><span id="placeholder">Image preview</span></div>
+<div class="actions"><button id="sample">Load sample</button><label class="secondary">Upload digit<input id="file" type="file" accept="image/png,image/jpeg"></label></div>
+<button id="analyze" type="button" disabled>Analyze image</button></section>
+<section class="panel"><h2>Model output</h2><p id="status" role="status">Choose an image to get started.</p><div id="results" hidden>
+<h3 id="prediction"></h3><ol id="scores"></ol><div class="visuals"><figure><img id="heat" alt="Grad-CAM heatmap"><figcaption>Activation heatmap</figcaption></figure><figure><img id="overlay" alt="Heatmap over the input digit"><figcaption>Input overlay</figcaption></figure></div>
+<p class="note">Grad-CAM highlights regions that influenced the digit prediction. Scores apply to the ten digit classes.</p><button id="save" class="secondary">Download result JSON</button></div></section>
+</div>
+</main><footer class="shell">DermaFungi AI · Local research learning lab</footer>
+</body></html>

@@ -1,0 +1,58 @@
+{
+  "folders": [
+    {
+      "path": "C:/xampp/htdocs/Programming/DermaFungi-AI"
+    },
+    {
+      "path": "."
+    }
+  ],
+  "settings": {
+    "python.defaultInterpreterPath": "C:/xampp/htdocs/Programming/DermaFungi-AI/.venv/Scripts/python.exe"
+  },
+  "tasks": {
+    "version": "2.0.0",
+    "tasks": [
+      {
+        "label": "Start digit web app",
+        "type": "process",
+        "command": "C:/xampp/htdocs/Programming/DermaFungi-AI/.venv/Scripts/python.exe",
+        "args": [
+          "-B",
+          "-m",
+          "uvicorn",
+          "src.api:app",
+          "--host",
+          "127.0.0.1",
+          "--port",
+          "8026"
+        ],
+        "options": {
+          "cwd": "C:/xampp/htdocs/Programming/DermaFungi-AI",
+          "env": {
+            "TEMP": "E:/DermaFungi-AI-Materials/tmp",
+            "TMP": "E:/DermaFungi-AI-Materials/tmp"
+          }
+        },
+        "problemMatcher": []
+      },
+      {
+        "label": "Test 10000 MNIST images",
+        "type": "process",
+        "command": "C:/xampp/htdocs/Programming/DermaFungi-AI/.venv/Scripts/python.exe",
+        "args": [
+          "-B",
+          "E:/DermaFungi-AI-Materials/Submission/test_mnist.py"
+        ],
+        "options": {
+          "cwd": "C:/xampp/htdocs/Programming/DermaFungi-AI",
+          "env": {
+            "TEMP": "E:/DermaFungi-AI-Materials/tmp",
+            "TMP": "E:/DermaFungi-AI-Materials/tmp"
+          }
+        },
+        "problemMatcher": []
+      }
+    ]
+  }
+}

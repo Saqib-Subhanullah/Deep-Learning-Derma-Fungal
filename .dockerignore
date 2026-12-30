@@ -1,0 +1,9 @@
+.venv
+private
+__pycache__
+.pytest_cache
+*.zip
+research
+notebooks
+documentation
+
